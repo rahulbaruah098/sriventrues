@@ -52,7 +52,7 @@ export function DirectoryDetail({ kind }) {
   const { slug } = useParams();
   const m = meta[kind];
   const data = useData('public/directory/'+kind+'/'+encodeURIComponent(slug));
-  return <main className="sri-directory-detail wrap band"><Resource value={data}>{row => <>
+  return <main className={"sri-directory-detail sri-directory-detail--"+kind+" wrap band"}><Resource value={data}>{row => <>
     <Seo title={nameOf(row,kind)} description={row.summary || row.designation}/>
     <Link to={m.root} className="sri-directory-back"><ArrowLeft size={18}/> Back to {m.label}</Link>
     <div className="sri-directory-detail-grid"><div><span className="eyebrow">{kind==='blogs' ? row.category : kind==='team' ? 'MEET THE TEAM' : 'OUR CONSULTANTS'}</span><h1>{nameOf(row,kind)}</h1>

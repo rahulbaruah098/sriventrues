@@ -113,3 +113,21 @@
   .sri-directory--team .sri-directory-card-body,
   .sri-directory--consultants .sri-directory-card-body {padding: 1rem}
 }
+
+/* Blog article typography: readable title and a calm, consistent heading scale in the body. */
+.sri-directory-detail--blogs h1{font-size:clamp(1.75rem,2.8vw,2.75rem);line-height:1.15;letter-spacing:-.02em;text-transform:none;max-width:24ch}
+.sri-directory-detail--blogs .sri-directory-detail-grid>div>p:not(.sri-directory-intro){color:#5b6b66;font-size:.95rem}
+.sri-directory-detail--blogs .sri-directory-intro{font-size:1.15rem;line-height:1.7}
+.sri-directory-article{font-family:var(--font-sans,Manrope,Arial,sans-serif);color:#22312c}
+.sri-directory-article :is(h1,h2,h3,h4){font-family:var(--font-sans,Manrope,Arial,sans-serif);text-transform:none;letter-spacing:-.01em;line-height:1.3;color:var(--navy,#102b50);font-weight:780;margin:2.2em 0 .6em}
+.sri-directory-article h1,.sri-directory-article h2{font-size:clamp(1.45rem,2.1vw,1.85rem)}
+.sri-directory-article h3{font-size:clamp(1.18rem,1.5vw,1.35rem)}
+.sri-directory-article h4{font-size:1.08rem}
+.sri-directory-article>:first-child{margin-top:0}
+.sri-directory-article p{margin:0 0 1.15em}
+.sri-directory-article :is(ul,ol){margin:0 0 1.2em;padding-left:1.4em}
+.sri-directory-article li{margin-bottom:.4em}
+.sri-directory-article blockquote{margin:1.6em 0;padding:.4em 0 .4em 1.2em;border-left:4px solid #087451;color:#3d4d48;font-style:italic}
+.sri-directory-article a{color:#087451;overflow-wrap:anywhere}
+.sri-directory-article img{display:block;margin:1.6em 0}
+@media(max-width:640px){.sri-directory-detail--blogs h1{font-size:clamp(1.5rem,6.5vw,1.9rem)}.sri-directory-article{font-size:1rem}}
